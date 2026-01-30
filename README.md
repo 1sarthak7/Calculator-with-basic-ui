@@ -14,14 +14,14 @@ The application supports common mathematical operations and is designed to be ea
 
 ##  Features
 
-* ➕ Addition
-* ➖ Subtraction
-* ✖️ Multiplication
-* ➗ Division
-* 🔢 Decimal support
-* 🧠 Error handling (invalid inputs, division by zero)
-* 🎨 Modern UI layout with clean buttons and spacing
-* ⌨️ Responsive button interactions
+*  Addition
+*  Subtraction
+*  Multiplication
+*  Division
+*  Decimal support
+*  Error handling (invalid inputs, division by zero)
+*  Modern UI layout with clean buttons and spacing
+*  Responsive button interactions
 
 ---
 
