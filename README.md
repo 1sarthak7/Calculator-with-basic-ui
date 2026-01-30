@@ -29,7 +29,7 @@ The application supports common mathematical operations and is designed to be ea
 
 * **Python 3**
 * **GUI Library** (such as Tkinter / PyQt – based on implementation)
-* Object-oriented programming principles
+* Object oriented programming principles
 
 ---
 
@@ -61,32 +61,6 @@ Calculator/
    ```bash
    python Calc2.py
    ```
-
----
-
-##  UI Preview
-
-> The calculator features a clean layout, large readable display, and well-spaced buttons inspired by modern OS calculators.
-
----
-
-##  Learning Outcomes
-
-* Understanding GUI development in Python
-* Handling user inputs and events
-* Implementing calculator logic cleanly
-* Designing user-friendly interfaces
-* Structuring a Python project professionally
-
----
-
-##  Future Enhancements
-
-* Scientific calculator functions
-* Keyboard input support
-* Dark / Light mode toggle
-* Calculation history panel
-* Animations and UI transitions
 
 ---
 
